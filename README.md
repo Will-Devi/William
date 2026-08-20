@@ -7,3 +7,5 @@ Tenho familiaridade com **Git**, **GitHub**, **Linux** e linha de comando, funda
 A disciplina de **Design Profissional** tem sido fundamental para estruturar minha presença digital, desenvolvendo portfólio no GitHub, perfil no LinkedIn e planejamento de carreira.
 
 🎯 Busco minha primeira oportunidade como **Desenvolvedor Java Júnior** ou **Estagiário**, onde possa aplicar meus conhecimentos, aprender com profissionais experientes e evoluir constantemente.
+
+
